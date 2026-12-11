@@ -1,0 +1,71 @@
+{
+  "regression_test": {
+    "RNN-0": {
+      "MAE": 0.4477202296257019,
+      "RMSE": 0.6203078031539917
+    },
+    "last_value": {
+      "MAE": 0.4792008697986603,
+      "RMSE": 0.7114949226379395
+    },
+    "previous_day": {
+      "MAE": 0.5984376072883606,
+      "RMSE": 0.8883238434791565
+    }
+  },
+  "classifier_test": {
+    "TP": 0,
+    "FP": 2,
+    "TN": 653,
+    "FN": 1,
+    "precision": 0.0,
+    "recall": 0.0,
+    "F1": 0.0,
+    "accuracy": 0.9954268292682927,
+    "positive_rate": 0.001524390243902439
+  },
+  "always_normal_test": {
+    "TP": 0,
+    "FP": 0,
+    "TN": 655,
+    "FN": 1,
+    "precision": 0.0,
+    "recall": 0.0,
+    "F1": 0.0,
+    "accuracy": 0.9984756097560976,
+    "positive_rate": 0.001524390243902439
+  },
+  "previous_hour_anomaly_test": {
+    "TP": 0,
+    "FP": 1,
+    "TN": 654,
+    "FN": 1,
+    "precision": 0.0,
+    "recall": 0.0,
+    "F1": 0.0,
+    "accuracy": 0.9969512195121951,
+    "positive_rate": 0.001524390243902439
+  },
+  "positive_rates": {
+    "train": {
+      "positive": 30,
+      "total": 2889,
+      "rate": 0.010384215973317623
+    },
+    "validation": {
+      "positive": 1,
+      "total": 655,
+      "rate": 0.0015267175622284412
+    },
+    "test": {
+      "positive": 1,
+      "total": 656,
+      "rate": 0.0015243901871144772
+    }
+  },
+  "selection_file_sha256": "5c19558d688363b364e839ba197d9750fb6c67686e88d30307221cad955dcb0e",
+  "test_model_passes": {
+    "regression": 1,
+    "classifier": 1
+  }
+}

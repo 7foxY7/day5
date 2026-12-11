@@ -1,0 +1,67 @@
+{
+  "regression": {
+    "name": "RNN-0",
+    "cell": "rnn",
+    "window": 48,
+    "hidden": 32,
+    "layers": 1,
+    "dropout": 0.0,
+    "lr": 0.001,
+    "best_epoch": 16,
+    "best_val_loss": 0.3484247087749816,
+    "epochs_run": 24,
+    "seconds": 1.6652393341064453,
+    "parameters": 1153,
+    "val_MAE": 0.41612520813941956,
+    "val_RMSE": 0.5792231559753418
+  },
+  "validation_baselines": {
+    "last_value": {
+      "MAE": 0.45171239972114563,
+      "RMSE": 0.6633724570274353
+    },
+    "previous_day": {
+      "MAE": 0.6561822295188904,
+      "RMSE": 0.9254924654960632
+    }
+  },
+  "classifier": {
+    "best_epoch": 42,
+    "best_val_loss": 0.051706566335988864,
+    "epochs_run": 48,
+    "seconds": 8.585271457908675,
+    "parameters": 4513
+  },
+  "probability_threshold": 0.85,
+  "anomaly_rule": {
+    "median": 0.9802666902542114,
+    "scale_mad": 0.9362618923187256,
+    "robust_threshold": 3.5,
+    "lower_kw": -2.296649932861328,
+    "upper_kw": 4.257183313369751,
+    "pos_weight": 95.3,
+    "train_window_positives": 30
+  },
+  "validation_classifier_at_05": {
+    "TP": 1,
+    "FP": 8,
+    "TN": 646,
+    "FN": 0,
+    "precision": 0.1111111111111111,
+    "recall": 1.0,
+    "F1": 0.19999999999999998,
+    "accuracy": 0.9877862595419847,
+    "positive_rate": 0.0015267175572519084
+  },
+  "validation_classifier_selected": {
+    "TP": 1,
+    "FP": 3,
+    "TN": 651,
+    "FN": 0,
+    "precision": 0.25,
+    "recall": 1.0,
+    "F1": 0.4,
+    "accuracy": 0.9954198473282443,
+    "positive_rate": 0.0015267175572519084
+  }
+}

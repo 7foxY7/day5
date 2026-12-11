@@ -1,0 +1,20 @@
+{
+  "source": "https://archive.ics.uci.edu/dataset/235/individual+household+electric+power+consumption",
+  "download_url": "https://archive.ics.uci.edu/static/public/235/individual+household+electric+power+consumption.zip",
+  "citation": "Hebrail, G. & Berard, A. (2006). Individual Household Electric Power Consumption. UCI. DOI: 10.24432/C58K54.",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "raw_archive_sha256": "9f84b46ade8a2d8e1286ec4b2b6c2987a45a755c59f263be3b3b3d10dfbda3ff",
+  "series_sha256": "cda57dc23a0b73ae14ddb89acd0ce78b09cc6bac791d146655f83408d1599acb",
+  "raw_selected_rows": 262080,
+  "duplicate_minutes": 0,
+  "missing_minute_values": 8,
+  "hourly_rows": 4368,
+  "hours_below_54_valid_minutes": 0,
+  "start": "2008-01-01 00:00:00",
+  "end": "2008-06-30 23:00:00",
+  "frequency": "1 hour",
+  "units": "kW (hourly mean active power)",
+  "timezone": "Not specified in source; naive source clock retained. No UTC/DST conversion assumed.",
+  "aggregation": "Mean of available minutes, at least 54/60 required; duplicate minutes averaged."
+}

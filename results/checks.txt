@@ -1,0 +1,6 @@
+Unit tests: 12 passed (pytest).
+Dependency check: no broken requirements found.
+PASS: source and selection hashes; train-only scaler; all 8 regression checkpoints on validation;
+best epochs; selection rule; validation probability threshold; timestamps; saved test predictions;
+MAE/RMSE; anomaly labels; confusion matrix; precision/recall/F1; split counts.
+No model inference on test was repeated by this check.

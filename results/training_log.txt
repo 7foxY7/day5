@@ -1,0 +1,118 @@
+RNN-0: epoch 1, train=0.90770, val=0.48158
+RNN-0: epoch 5, train=0.50563, val=0.36017
+RNN-0: epoch 10, train=0.48327, val=0.35742
+RNN-0: epoch 15, train=0.45523, val=0.34926
+RNN-0: epoch 20, train=0.44443, val=0.35020
+LSTM-0: epoch 1, train=0.95500, val=0.58043
+LSTM-0: epoch 5, train=0.51700, val=0.36198
+LSTM-0: epoch 10, train=0.48246, val=0.36064
+LSTM-0: epoch 15, train=0.46377, val=0.36326
+LSTM-window24: epoch 1, train=0.95500, val=0.58043
+LSTM-window24: epoch 5, train=0.51702, val=0.36199
+LSTM-window24: epoch 10, train=0.48281, val=0.36044
+LSTM-window24: epoch 15, train=0.46377, val=0.36418
+LSTM-window168: epoch 1, train=0.95500, val=0.58043
+LSTM-window168: epoch 5, train=0.51700, val=0.36198
+LSTM-window168: epoch 10, train=0.48246, val=0.36064
+LSTM-window168: epoch 15, train=0.46377, val=0.36325
+LSTM-hidden16: epoch 1, train=0.91630, val=0.57354
+LSTM-hidden16: epoch 5, train=0.54206, val=0.37088
+LSTM-hidden16: epoch 10, train=0.48921, val=0.36157
+LSTM-hidden16: epoch 15, train=0.48022, val=0.36101
+LSTM-hidden16: epoch 20, train=0.46539, val=0.36300
+LSTM-layers2: epoch 1, train=0.98406, val=0.58585
+LSTM-layers2: epoch 5, train=0.49413, val=0.36392
+LSTM-layers2: epoch 10, train=0.47739, val=0.35894
+LSTM-layers2: epoch 15, train=0.45540, val=0.36070
+LSTM-dropout01: epoch 1, train=0.98374, val=0.58536
+LSTM-dropout01: epoch 5, train=0.50265, val=0.36497
+LSTM-dropout01: epoch 10, train=0.48173, val=0.35656
+LSTM-dropout01: epoch 15, train=0.46230, val=0.36059
+LSTM-lr0003: epoch 1, train=0.98983, val=0.62584
+LSTM-lr0003: epoch 5, train=0.82222, val=0.52842
+LSTM-lr0003: epoch 10, train=0.56370, val=0.38040
+LSTM-lr0003: epoch 15, train=0.50555, val=0.36145
+LSTM-lr0003: epoch 20, train=0.48900, val=0.35831
+LSTM-lr0003: epoch 25, train=0.48045, val=0.35696
+LSTM-lr0003: epoch 30, train=0.47056, val=0.35750
+classifier: epoch 1, train=1.33771, val=0.71916
+classifier: epoch 5, train=1.28764, val=0.31064
+classifier: epoch 10, train=1.03768, val=0.20379
+classifier: epoch 15, train=0.86004, val=0.13937
+classifier: epoch 20, train=0.77561, val=0.10838
+classifier: epoch 25, train=0.75391, val=0.08563
+classifier: epoch 30, train=0.77826, val=0.06881
+classifier: epoch 35, train=0.89401, val=0.05637
+classifier: epoch 40, train=0.87133, val=0.05353
+classifier: epoch 45, train=0.93442, val=0.05278
+{
+  "regression_test": {
+    "RNN-0": {
+      "MAE": 0.4477202296257019,
+      "RMSE": 0.6203078031539917
+    },
+    "last_value": {
+      "MAE": 0.4792008697986603,
+      "RMSE": 0.7114949226379395
+    },
+    "previous_day": {
+      "MAE": 0.5984376072883606,
+      "RMSE": 0.8883238434791565
+    }
+  },
+  "classifier_test": {
+    "TP": 0,
+    "FP": 2,
+    "TN": 653,
+    "FN": 1,
+    "precision": 0.0,
+    "recall": 0.0,
+    "F1": 0.0,
+    "accuracy": 0.9954268292682927,
+    "positive_rate": 0.001524390243902439
+  },
+  "always_normal_test": {
+    "TP": 0,
+    "FP": 0,
+    "TN": 655,
+    "FN": 1,
+    "precision": 0.0,
+    "recall": 0.0,
+    "F1": 0.0,
+    "accuracy": 0.9984756097560976,
+    "positive_rate": 0.001524390243902439
+  },
+  "previous_hour_anomaly_test": {
+    "TP": 0,
+    "FP": 1,
+    "TN": 654,
+    "FN": 1,
+    "precision": 0.0,
+    "recall": 0.0,
+    "F1": 0.0,
+    "accuracy": 0.9969512195121951,
+    "positive_rate": 0.001524390243902439
+  },
+  "positive_rates": {
+    "train": {
+      "positive": 30,
+      "total": 2889,
+      "rate": 0.010384215973317623
+    },
+    "validation": {
+      "positive": 1,
+      "total": 655,
+      "rate": 0.0015267175622284412
+    },
+    "test": {
+      "positive": 1,
+      "total": 656,
+      "rate": 0.0015243901871144772
+    }
+  },
+  "selection_file_sha256": "5c19558d688363b364e839ba197d9750fb6c67686e88d30307221cad955dcb0e",
+  "test_model_passes": {
+    "regression": 1,
+    "classifier": 1
+  }
+}
